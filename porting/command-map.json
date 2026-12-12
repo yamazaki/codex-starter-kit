@@ -128,6 +128,13 @@
       "disposition": "ADAPT",
       "target": "native:web-search+skill:prompt-patterns",
       "fidelityTarget": "distribution/files/common/skills/starter-kit-workflows/references/commands/web-source-review.md"
+    },
+    {
+      "source": "impossible",
+      "disposition": "DROP",
+      "target": null,
+      "fidelityTarget": null,
+      "reason": "長期保留の再挑戦台帳は通常の作業記録で足りるため見送り。専用の再評価需要が生じたら再検討する。"
     }
   ]
 }

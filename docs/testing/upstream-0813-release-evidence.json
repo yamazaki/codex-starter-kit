@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "targetVersion": "0.81.3-codex.1",
+  "targetCommit": "b3ac1bc1e1ec2f5c579cfe26c90681a8266b06b4",
+  "ownerAccepted": true,
+  "newModelRuns": 0,
+  "artifacts": {
+    "distribution/files/common/agents/planner.toml": "7e3ebc1d8f42c56c6476e6145a91ccc277e998c4974aa2a7ba9160300d67fa4c",
+    "distribution/files/common/skills/verification-loop/SKILL.md": "6c5c3081beb5f92cd1c2ece946099a9fc58514b0745629c566d0dea92ce4c6f9",
+    "distribution/files/common/skills/prompt-patterns/SKILL.md": "38cbab5c6f0a3007fa9b2580a65883e147e48922b3488e3f8075e137ca36382e",
+    "distribution/files/common/skills/starter-kit-workflows/references/commands/plan.md": "18f4fa3482771b1c3d3f1de292eef93eb0a62b366598393834f82fe6a1cf4143",
+    "distribution/files/common/skills/starter-kit-workflows/references/commands/verify.md": "c5a9c5d3d00938bf51cb4875bdb4aef19425c923c6da90be1822767552ccc237",
+    "porting/command-map.json": "4593245b0347836fe80190e8292ec0190d71d885f0db6f2ee7712735e59132c4",
+    "porting/config-map.json": "28838f551dea252f6a0540bfcb0392d3cd79519c6c2d63ebb3bfa830ea7e0ed8",
+    "porting/feature-map.json": "98221473056b390705cafb6a06cdbe7e2bcad2fb5ab519a3f781b2d8e1c5b4a9",
+    "porting/permissions-map.json": "654f2816e7d7232b513f10d50b1ba33ababf94688004d900d41a57f92f4f6d1f",
+    "porting/fidelity-contract.json": "168a58586eae44c09b0b2a623cdf583fa7937c5420ab3f6dc8d15472f0b6731f",
+    "upstream/source.json": "ddc436963bedc4396ee85335681c5b1a601fff923795ac4fcb9a4d978b5016a0",
+    "upstream/ledger/0.81.3.md": "ffc1951f44514af227137ae27ae6c0231bb5c63ee11bc1c136e94bdd6423b3b2",
+    "porting/upstream-0813-delta.json": "4c57826cbb792db3034662b3c3645e2df3d08c55916d843b98c62052bbd48c1d",
+    "tests/workflows-0813.test.mjs": "e476cc4072236bc76672acbd53a0f40adcf691d8e3f8de3d37b811e2f0f77593",
+    "docs/testing/upstream-0792-release-evidence.json": "8626867ebfa89bbb65611439c33bef6a6f6b9c4300b4feb0853773ef25bc1441",
+    "release/automatic-update-compatibility.json": "dace94e70c7cc9a1387fc8ea20d5adbd6eaa479bac802ea515f02044a33f43c9",
+    "docs/work/release/REL-0008-upstream-0813.md": "c303495e229f31e12f29670f667c8fd5ca0a906b39ecac3ee945afa740757641"
+  }
+}

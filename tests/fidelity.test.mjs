@@ -7,6 +7,7 @@ import {missingCommandSections} from '../scripts/lib/command-fidelity.mjs';
 
 const root = path.resolve(import.meta.dirname, "..");
 const contract = JSON.parse(fs.readFileSync(path.join(root, "porting/fidelity-contract.json"), "utf8"));
+const workflowRelease = contract.upstreamCommit === 'b3ac1bc1e1ec2f5c579cfe26c90681a8266b06b4';
 const permissions = JSON.parse(fs.readFileSync(path.join(root, "porting/permissions-map.json"), "utf8"));
 const configMap = JSON.parse(fs.readFileSync(path.join(root, "porting/config-map.json"), "utf8"));
 
@@ -32,7 +33,7 @@ test("fidelity contract covers every upstream Skill, agent, and feature", () => 
   assert.equal(new Set(contract.agents.map((entry) => entry.source)).size, 9);
   assert.equal(contract.features.length, 18);
   assert.equal(new Set(contract.features.map((entry) => entry.source)).size, 18);
-  assert.equal(contract.commands.length, 21);
+  assert.equal(contract.commands.length, workflowRelease ? 22 : 21);
   assert.equal(contract.rules.length, 8);
   assert.equal(contract.configFiles.length, 3);
 });
@@ -50,14 +51,14 @@ test("commands, rules, permissions, config, and feature resources have complete 
   }
   assert.equal(contract.rules.reduce((sum, entry) => sum + entry.sourceStatements, 0), 27);
   for (const entry of contract.rules) for (const target of entry.targets) assert.ok(fs.existsSync(path.join(root, target)));
-  assert.equal(permissions.deny.length, contract.upstreamCommit==='475212e627d490c57e593693c049a98cabe76b59'?50:57);
+  assert.equal(permissions.deny.length, workflowRelease || contract.upstreamCommit==='475212e627d490c57e593693c049a98cabe76b59'?50:57);
   assert.equal(permissions.allow.length, 87);
   assert.ok([...permissions.deny, ...permissions.allow].every((entry) => entry.target));
   assert.deepEqual(configMap.files.map((entry) => entry.source).sort(), contract.configFiles.map((entry) => entry.path).sort());
   assert.equal(Object.keys(configMap.pluginAlternatives).length, 15);
   assert.deepEqual(configMap.pluginDependencyAudit.hardDependencies, []);
   assert.ok(Object.values(configMap.pluginAlternatives).every((entry) => entry.requiredByCore === false && entry.target));
-  assert.equal(contract.features.reduce((sum, entry) => sum + entry.sourceFiles.length, 0), contract.upstreamCommit==='475212e627d490c57e593693c049a98cabe76b59'?46:48);
+  assert.equal(contract.features.reduce((sum, entry) => sum + entry.sourceFiles.length, 0), workflowRelease || contract.upstreamCommit==='475212e627d490c57e593693c049a98cabe76b59'?46:48);
   assert.ok(contract.features.every((entry) => entry.sourceFiles.every((file) => /^[0-9a-f]{64}$/u.test(file.sha256))));
 });
 

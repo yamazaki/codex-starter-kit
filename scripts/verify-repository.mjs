@@ -144,7 +144,7 @@ if (source.lastAcceptedCommit !== source.lastScannedCommit) {
   errors.push("accepted upstream baseline must also be the last scanned commit");
 }
 if (source.lastAcceptedCommit) {
-  const ledgerVersion=source.lastAcceptedCommit==='475212e627d490c57e593693c049a98cabe76b59'?'0.79.2':'0.78.1';
+  const ledgerVersion=source.lastAcceptedCommit==='b3ac1bc1e1ec2f5c579cfe26c90681a8266b06b4'?'0.81.3':source.lastAcceptedCommit==='475212e627d490c57e593693c049a98cabe76b59'?'0.79.2':'0.78.1';
   const ledger = fs.readFileSync(path.join(root, "upstream", "ledger", ledgerVersion+".md"), "utf8");
   if (!ledger.includes(source.lastAcceptedCommit)) {
     errors.push("accepted upstream commit is missing from the current ledger");
@@ -258,13 +258,15 @@ const expectedCommands = [
   "tdd", "test-coverage", "update-docs", "update-kit-dry-run", "update-kit", "verify",
   "web-article", "web-source-review",
 ];
+const workflowRelease = source.lastAcceptedCommit === 'b3ac1bc1e1ec2f5c579cfe26c90681a8266b06b4';
+if (workflowRelease) expectedCommands.push("impossible");
 const commandMap = readJson(path.join(root, "porting", "command-map.json"));
 if (commandMap.schemaVersion !== 1 || !Array.isArray(commandMap.commands)) {
   errors.push("porting/command-map.json is invalid");
 } else {
   const actualCommands = commandMap.commands.map((entry) => entry.source).sort();
   if (JSON.stringify(actualCommands) !== JSON.stringify([...expectedCommands].sort())) {
-    errors.push("command map does not cover the expected 21 upstream commands exactly once");
+    errors.push("command map does not cover the expected upstream commands exactly once");
   }
   const commandCounts = { ADAPT: 0, DROP: 0 };
   for (const entry of commandMap.commands) {
@@ -288,7 +290,7 @@ if (commandMap.schemaVersion !== 1 || !Array.isArray(commandMap.commands)) {
       }
     }
   }
-  if (JSON.stringify(commandCounts) !== JSON.stringify({ ADAPT: 20, DROP: 1 })) {
+  if (JSON.stringify(commandCounts) !== JSON.stringify({ ADAPT: 20, DROP: workflowRelease ? 2 : 1 })) {
     errors.push(`command map summary is unexpected: ${JSON.stringify(commandCounts)}`);
   }
 }
@@ -411,7 +413,7 @@ if (fidelity.schemaVersion !== 1 || fidelity.upstreamCommit !== source.lastAccep
       errors.push(`fidelity agent lacks Codex integration constraints: ${entry.source}`);
     }
   }
-  if (fidelity.commands?.length !== 21 || fidelity.rules?.length !== 8 || fidelity.configFiles?.length !== 3) {
+  if (fidelity.commands?.length !== expectedCommands.length || fidelity.rules?.length !== 8 || fidelity.configFiles?.length !== 3) {
     errors.push("fidelity contract does not cover commands, rules, and config completely");
   }
   for (const entry of fidelity.commands ?? []) {
@@ -424,7 +426,7 @@ if (fidelity.schemaVersion !== 1 || fidelity.upstreamCommit !== source.lastAccep
       for(const section of missingCommandSections(entry,text))errors.push(`fidelity command section is missing: ${entry.source} -> ${section}`);
     }
   }
-  if ((fidelity.features ?? []).reduce((sum, entry) => sum + (entry.sourceFiles?.length ?? 0), 0) !== (source.lastAcceptedCommit==='475212e627d490c57e593693c049a98cabe76b59'?46:48)) {
+  if ((fidelity.features ?? []).reduce((sum, entry) => sum + (entry.sourceFiles?.length ?? 0), 0) !== (workflowRelease || source.lastAcceptedCommit==='475212e627d490c57e593693c049a98cabe76b59'?46:48)) {
     errors.push("fidelity feature source-file inventory is incomplete");
   }
 }

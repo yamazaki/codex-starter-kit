@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "475212e627d490c57e593693c049a98cabe76b59",
+  "targetCommit": "b3ac1bc1e1ec2f5c579cfe26c90681a8266b06b4",
+  "commits": [
+    "0504a32d72f9205bc1e53937a07f635526ff864c",
+    "258a9d9593607d1b3bf18ebe030e0a639e1df0a4",
+    "872ac59f2012cca59442c85a9c74e44283a3ec99",
+    "2d7c36a34e4f2efae0740900ba14b2883fc53395",
+    "c3332e6c5830208390e52ec6e4dde31541b10569",
+    "b6453d0c6b76c5f48c61cc926923c418608a2783",
+    "d441b9db593bae63a793909a6b02433bf5ab83d8",
+    "28df50618398b8bf1c29d1112efd5a5752750c40",
+    "177426d618c778932743647c04b7a33016548952",
+    "b3ac1bc1e1ec2f5c579cfe26c90681a8266b06b4"
+  ],
+  "requirements": [
+    {
+      "id": "verify",
+      "disposition": "ADAPT",
+      "reason": "検証範囲と根拠、未実施・判定・PR条件を一本化。旧版と欠落時の報告も保持。"
+    },
+    {
+      "id": "plan",
+      "disposition": "ADAPT",
+      "reason": "完了条件と確認方法を先に提示。委任不可でも同順で、承認境界を維持。"
+    },
+    {
+      "id": "docs",
+      "disposition": "ADAPT",
+      "reason": "利用者向けの説明をCodexの入口と採否に合わせる。"
+    },
+    {
+      "id": "test",
+      "disposition": "ADAPT",
+      "reason": "両手順の契約とGit、更新の隔離試験。"
+    },
+    {
+      "id": "failure",
+      "disposition": "DROP",
+      "reason": "長期保留の再挑戦台帳は通常の作業記録で足りるため見送り。専用の再評価需要が生じたら再検討する。"
+    },
+    {
+      "id": "decision",
+      "disposition": "DROP",
+      "reason": "採否の根拠として参照済み。配布しない。"
+    },
+    {
+      "id": "auth",
+      "disposition": "DROP",
+      "reason": "Claude側からのキー設定・確認を提供しない。"
+    },
+    {
+      "id": "plugin",
+      "disposition": "DROP",
+      "reason": "Claudeのplugin取得・導入記録と確認画面がない。"
+    },
+    {
+      "id": "mdm",
+      "disposition": "DROP",
+      "reason": "MDM配布とbundle固定を提供しない。"
+    },
+    {
+      "id": "web",
+      "disposition": "DROP",
+      "reason": "抽出用依存とCIを同梱しない。"
+    },
+    {
+      "id": "shell",
+      "disposition": "DROP",
+      "reason": "Nodeの更新・配布処理には該当するシェルのpipefail、端末質問、MDM固定、tmuxシェル通知の経路がない。"
+    }
+  ],
+  "changes": [
+    {
+      "path": ".github/workflows/skill-web-content-extraction.yml",
+      "sha256": "36d987a4f5eda8bbcd1aa404290cc28550cc4032d522165a6d35077f342c34a1",
+      "requirement": "web",
+      "targets": []
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "bc665cec3e3ba446676eb829673bbfa62b6c1216e89c62a4aca457e92a96f1f2",
+      "requirement": "docs",
+      "targets": [
+        "README.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a47b4275baa07ecb1828c722d31b5246f4dd446aea9f01bfeb8b4660d4587868",
+      "requirement": "docs",
+      "targets": [
+        "README.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "path": "README.md",
+      "sha256": "b497ec5cdad3ad16791af6289cd69693fd78ae3eccee46f8df86e5bb2165009d",
+      "requirement": "docs",
+      "targets": [
+        "README.md",
+        "CHANGELOG.md"
+      ]
+    },
+    {
+      "path": "agents/planner.md",
+      "sha256": "5b7f182cfc62bf1b49a9fbe26f791d5c3706dfd242e42ebde706f4694df4f65a",
+      "requirement": "plan",
+      "targets": [
+        "distribution/files/common/agents/planner.toml"
+      ]
+    },
+    {
+      "path": "commands/impossible.md",
+      "sha256": "b935e69f43e64a763049721bf8b2a6f0e62554d7c73b7e6c2c9c3114f009dcd6",
+      "requirement": "failure",
+      "targets": []
+    },
+    {
+      "path": "commands/learn.md",
+      "sha256": "550dbc55c00a32c160bd749c615bd3e7c9c2ee4646627cd91fb4e45b7d173710",
+      "requirement": "failure",
+      "targets": []
+    },
+    {
+      "path": "commands/plan.md",
+      "sha256": "859bb265f29d49cd817165bd2f04ed00c59d3c207664c057ac04712160e45fca",
+      "requirement": "plan",
+      "targets": [
+        "distribution/files/common/skills/starter-kit-workflows/references/commands/plan.md"
+      ]
+    },
+    {
+      "path": "commands/verify.md",
+      "sha256": "fdfad043b120ff004b17f2ac9a2f9d9cf85825597f439feeeb98ad91682a28e0",
+      "requirement": "verify",
+      "targets": [
+        "distribution/files/common/skills/starter-kit-workflows/references/commands/verify.md"
+      ]
+    },
+    {
+      "path": "docs/decisions/2026-12-ambition-bottleneck.md",
+      "sha256": "ef4a9596d13d742912515466772747d2ef3c4bb6900e62b13c2fa4d3d0744751",
+      "requirement": "decision",
+      "targets": []
+    },
+    {
+      "path": "docs/mdm/README.md",
+      "sha256": "68700db9572a8e0ca6737c16d936cacaaa36fdd41d4748df92bb7d8e5e9e6907",
+      "requirement": "mdm",
+      "targets": []
+    },
+    {
+      "path": "features/tmux-hooks/scripts/check-bash.sh",
+      "sha256": "a3f1be63af04da630ef39fd2cb5f3e25a32d50225b9797e2eb2964d0369ed93e",
+      "requirement": "shell",
+      "targets": []
+    },
+    {
+      "path": "lib/codex-setup.sh",
+      "sha256": "973385fb7d317d772daa8fde8eee5ddf1c4aa16410a0613f4d45034f7595e7c2",
+      "requirement": "auth",
+      "targets": []
+    },
+    {
+      "path": "lib/deploy.sh",
+      "sha256": "23a7b85fede9850350fbb063c6dea87455a13ea44e116abad71df9e8d8bbec06",
+      "requirement": "shell",
+      "targets": []
+    },
+    {
+      "path": "lib/merge.sh",
+      "sha256": "ccf753d93392f4b7d6f2866d3f755458297749606279c409f96c94299d0b6b6e",
+      "requirement": "shell",
+      "targets": []
+    },
+    {
+      "path": "lib/plugin-adoption.sh",
+      "sha256": "3733fca49f882cadc9ac0350948174a7b1be36a38b0ffe0f7a57f653ff83e1d6",
+      "requirement": "plugin",
+      "targets": []
+    },
+    {
+      "path": "lib/plugin-provenance.sh",
+      "sha256": "d1422bfd6668b7ed2ad5e1242f276af1ef0a58d265ba36b3f473c77bae663996",
+      "requirement": "plugin",
+      "targets": []
+    },
+    {
+      "path": "lib/prerequisites.sh",
+      "sha256": "b2bc6e18aa7c2ecb8a21a12f6cba40abff0c81e7f50f1b3046f350599962d10a",
+      "requirement": "shell",
+      "targets": []
+    },
+    {
+      "path": "lib/update.sh",
+      "sha256": "08966095dca72e17a028b63a62d41d4d739f58c08c8611c8d0fa5371623f7fa3",
+      "requirement": "shell",
+      "targets": []
+    },
+    {
+      "path": "mdm/detect-mdm.sh",
+      "sha256": "6e95919ce5688258fe3cc53f7017805fae875091492e05acc03026110e0881d9",
+      "requirement": "mdm",
+      "targets": []
+    },
+    {
+      "path": "mdm/install-mdm.sh",
+      "sha256": "6ba4fe7a2d7688eb9bc130cb3004fb83499e1b2a510cd4d3bb4787795fee242f",
+      "requirement": "mdm",
+      "targets": []
+    },
+    {
+      "path": "setup.sh",
+      "sha256": "0d685d32fcf5fc9cd1bdb083ba47356aa6b80af5f14552399bee8441e883f884",
+      "requirement": "shell",
+      "targets": []
+    },
+    {
+      "path": "skills/prompt-patterns/SKILL.md",
+      "sha256": "4545838259802ae4edae2b23b5512287074f6db9cffaa3ddf60a3d5be60005d6",
+      "requirement": "plan",
+      "targets": [
+        "distribution/files/common/skills/prompt-patterns/SKILL.md"
+      ]
+    },
+    {
+      "path": "skills/verification-loop/SKILL.md",
+      "sha256": "7bcd46e899819e3dc483c6c9633877a79248b07404a2000c3dba4c97bdef982d",
+      "requirement": "verify",
+      "targets": [
+        "distribution/files/common/skills/verification-loop/SKILL.md"
+      ]
+    },
+    {
+      "path": "skills/web-content-extraction/package-lock.json",
+      "sha256": "1a6edc4a12015f507b366c8ed758a373540bc5142fd85e010cc82f1588b1ef97",
+      "requirement": "web",
+      "targets": []
+    },
+    {
+      "path": "tests/unit/test-agent-workflow-docs.sh",
+      "sha256": "6c7c921c27cb906ba594e1ac082e5afbbdbc5aaa970557d2e979b15501e7d8a8",
+      "requirement": "test",
+      "targets": [
+        "tests/workflows-0813.test.mjs"
+      ]
+    },
+    {
+      "path": "tests/unit/test-codex-setup.sh",
+      "sha256": "88d7fac4bd77c83a112c381857171e9c138ff154b694c7b51ec35c8409df71dc",
+      "requirement": "auth",
+      "targets": []
+    },
+    {
+      "path": "tests/unit/test-interactive-prompts.sh",
+      "sha256": "6380709ad6e6b702549a2b4a80332313d3bda950b8dea0623aaa7e81b89977b2",
+      "requirement": "shell",
+      "targets": []
+    },
+    {
+      "path": "tests/unit/test-mdm-detect.sh",
+      "sha256": "6f2e3dbb912d8afb8efb4e3674068c44841ecbc1c9a8843cf3cd93903223b596",
+      "requirement": "mdm",
+      "targets": []
+    },
+    {
+      "path": "tests/unit/test-plugin-adoption.sh",
+      "sha256": "aea3525a577755717c0c934f7728cb6d84c07a53d3d5f187b9475c0568f5815a",
+      "requirement": "plugin",
+      "targets": []
+    },
+    {
+      "path": "tests/unit/test-prerequisites.sh",
+      "sha256": "5e34b8f091759f42e0c17041837f27f464f815c4e5623261ef72a168a76e2b5f",
+      "requirement": "shell",
+      "targets": []
+    },
+    {
+      "path": "tests/unit/test-setup-refactor.sh",
+      "sha256": "73fab1857be04546ac63695787bbee0854b4ae477a50a5dfb679a87f6b4ff1b6",
+      "requirement": "plugin",
+      "targets": []
+    },
+    {
+      "path": "tests/unit/test-web-content-extraction.sh",
+      "sha256": "4171d9cae32d6a583abe8655df1ccb4ca632659d2f4afd561f0f4ab4ffe68089",
+      "requirement": "web",
+      "targets": []
+    },
+    {
+      "path": "uninstall.sh",
+      "sha256": "d798028c995f0b9bdbef046c4dce02f434e829fb61f5d094bde6f8cb357ef5de",
+      "requirement": "shell",
+      "targets": []
+    }
+  ]
+}

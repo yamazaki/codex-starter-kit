@@ -20,7 +20,8 @@ codex-starter-kitはClaude本家の自動mirrorではない。本家の目的と
 ## 現在のaccepted baseline
 
 - [全機能のCodex移植概要](assessments/0.78.1-porting-overview.md)
-- [0.79.2 ledger](ledger/0.79.2.md)（現行）
+- [0.81.3 ledger](ledger/0.81.3.md)（現行）
+- [0.79.2 ledger](ledger/0.79.2.md)（履歴）
 - [0.78.1 ledger](ledger/0.78.1.md)（履歴）
 - [初回baseline評価](assessments/0.78.1-initial-baseline.md)
 - [command対応](assessments/0.78.1-command-mapping.md)

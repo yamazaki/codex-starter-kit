@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "upstreamCommit": "475212e627d490c57e593693c049a98cabe76b59",
+  "upstreamCommit": "b3ac1bc1e1ec2f5c579cfe26c90681a8266b06b4",
   "files": [
     {
       "source": "config/permissions.json",
@@ -112,6 +112,6 @@
     "conclusion": "No distributed Skill, agent, rule, command workflow, or retained feature requires an Anthropic marketplace plugin at runtime."
   },
   "status": "accepted",
-  "deltaContract": "porting/upstream-0792-delta.json",
-  "acceptanceEvidence": "docs/testing/upstream-0792-release-evidence.json"
+  "deltaContract": "porting/upstream-0813-delta.json",
+  "acceptanceEvidence": "docs/testing/upstream-0813-release-evidence.json"
 }

@@ -113,8 +113,8 @@
       "reason": "非同梱のweb-content-extraction依存をsession startで可変更新せず、review-firstなversioned releaseを優先する"
     }
   ],
-  "upstreamCommit": "475212e627d490c57e593693c049a98cabe76b59",
+  "upstreamCommit": "b3ac1bc1e1ec2f5c579cfe26c90681a8266b06b4",
   "status": "accepted",
-  "deltaContract": "porting/upstream-0792-delta.json",
-  "acceptanceEvidence": "docs/testing/upstream-0792-release-evidence.json"
+  "deltaContract": "porting/upstream-0813-delta.json",
+  "acceptanceEvidence": "docs/testing/upstream-0813-release-evidence.json"
 }

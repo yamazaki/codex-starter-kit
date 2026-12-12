@@ -1,7 +1,7 @@
 # REL-0007: upstream 0.79.2対応版の公開準備
 
 - Classification: RELEASE
-- Status: review
+- Status: complete
 - Upstream Version: 0.79.2
 - Upstream Commit: 475212e627d490c57e593693c049a98cabe76b59
 - Candidate Version: 0.79.2-codex.1（未リリース候補）
@@ -106,3 +106,11 @@ MNT-0022の追試確定: f624186/CI39118219294で3 OS通常141/組立141各成�
 ## 正式構成の3 OS確認
 
 最終コード160ba7c/CI 39120452291でLinux/macOS/Windowsとも通常142件・独立accepted export142件、失敗・skip0。証拠はdocs/testing/upstream-0792-formal-ci-proof.json。runtimeの実起動証拠は今回のコードとbyte一致。再生成時のpending保持と説明重複も修正し、pendingからacceptedへ昇格しない試験を確認。公開前監査は最終exportそのものに対して別packetに保存し、この文書を自身の合格証明にはしない。public main f844d9cを比較基準とし、公開push/tag v0.79.2-codex.1/GitHub Releaseは未実施。本番kitの初回移行はこのsessionで実施しない。
+
+## 2026-10-18 公開完了・読み戻し
+
+本人は公開main反映・tag・GitHub Release作成の3操作への確認に「進めてください」と回答。承認済み360fileと同一Git treeの公開commit a2299b57e2d6a40d40727eee40868b338299e96bを既存公開履歴へ追加し、v0.79.2-codex.1 annotated tagと正式latest Releaseを公開した。追加53・更新29・削除0。Private履歴/internalを持ち込まず、public author/committer/taggerは既存GitHub noreplyを使用。追加3-engine監査はraw検出を保持し、hash参照と予約.invalid fixture等へ照合後、未解決credential候補0。Release文案/commit/tag metadataの検出は0。
+
+公開CI39133261518はLinux/macOS/Windowsで通常142/組立142件各成功、FAIL/SKIP0。public-content検査も成功。main/tag/Release名・内容・正式latest状態をreadbackし、匿名HTTPでReleaseページとtag VERSIONが200。実GitHub Release/tag取得で全360fileを照合し、隔離旧.5からの手動移行、7runtime更新、AGENTS/選択/設定/safety-net/Hook定義保持、新入口の再実行・自動入口による現行版確認、snapshot復元の8項目が成功。これはNode隔離検証であり、新しい実Codex UIセッション試験ではない。初回の検査補助は正常時の無出力をJSONと誤解して失敗し、出力契約に合わせて修正・再試験した。製品コードは変更していない。原失敗をprivate証拠へ保持した。
+
+公開結果は[公開確認証拠](../../testing/upstream-0792-publication-proof.json)に記録。公開タグの内容は作成時のまま保持する。

@@ -87,6 +87,21 @@ Paste a screenshot of the issue, then:
 Look at this screenshot. The layout is broken. Fix it.
 ```
 
+## Delegation Patterns
+
+### Goal-and-Check Brief
+Use this by default for an authorized task.
+```
+Goal: [desired outcome and scope]
+Guardrails: [what must stay unchanged and what is off limits]
+Done: [testable conditions, marking manual checks as human-check]
+Check: [exact commands for each condition]
+Escalate when: [where to stop and ask for a decision]
+Choose the steps within the authorized scope. Preserve approval requirements.
+```
+If Done cannot be checked, add the missing check first or agree on a human check.
+Use the Phase-wise Gated Plan when sequencing carries risk, such as a migration or data change.
+
 ## Session Management Patterns
 
 ### Phase-wise Gated Plan

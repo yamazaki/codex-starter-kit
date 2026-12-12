@@ -4,7 +4,7 @@
 
 | ID | 分類 | 件名 | status |
 | --- | --- | --- | --- |
-| REL-0007 | RELEASE | [upstream 0.79.2対応版の公開準備](release/REL-0007-upstream-0792.md) | review |
+| REL-0008 | RELEASE | [0.81.3-codex.1公開](release/REL-0008-upstream-0813.md) | in_progress |
 | GOV-0005 | GOVERNANCE | [一コマンド更新と自動更新の事前承認](governance/GOV-0005-update-authorization.md) | in_progress |
 | MNT-0020 | MAINTENANCE | [手動・セッション開始時更新の共通化](maintenance/MNT-0020-update-entrypoints.md) | in_progress |
 
@@ -18,6 +18,9 @@
 
 | ID | 分類 | 件名 | status |
 | --- | --- | --- | --- |
+| REL-0007 | RELEASE | [upstream 0.79.2対応版の公開準備](release/REL-0007-upstream-0792.md) | complete |
+| PORT-0014 | PORT | [計画と検証の整合](port/PORT-0014-workflows.md) | complete |
+| SYNC-0006 | SYNC | [0.79.3〜0.81.3の取り込み計画](sync/SYNC-0006-upstream.md) | complete |
 | MNT-0022 | MAINTENANCE | [自動適用の実装契約修正](maintenance/MNT-0022-auto-apply-contract.md) | complete |
 | PORT-0012 | PORT | [更新lockの診断と復旧案内](port/PORT-0012-update-lock-diagnostics.md) | complete |
 | PORT-0013 | PORT | [0.79.2差分の要件対応](port/PORT-0013-0792-traceability.md) | complete |

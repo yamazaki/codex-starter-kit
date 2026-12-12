@@ -83,7 +83,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "0993a4b839172d24850e265b54c51fefd47b0e766713c61cb9cb56175f2a02fe",
+      "sha256": "08da86ac44fcf0ca0c845774282e3b710f7e81ec21b4688ca16d7173be8c1094",
       "mode": "0644"
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "ba59018f9306d8ffa153ab92e0fe32b7e27f370022dcf201e79c64ab1d02be00",
+      "sha256": "ac6931f14bdee92f154ee72010454dbeb383dae76a816f34ae8a8c5e262c33bd",
       "mode": "0644"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "path": "VERSION",
-      "sha256": "9c35dc46be8b2e8a7cf33d68079e1a1d3fc9b63ccce6dd164ed44fd324b77ac3",
+      "sha256": "3de1b72cff089ee6d51e51cbcd28b97eed34dfb9da58ac93ae4a4f2617db10a1",
       "mode": "0644"
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "path": "distribution/files/common/agents/planner.toml",
-      "sha256": "a972f0590601c56106ac5d8aca07ea9c88b70a5532cd228aef0e499470ff4662",
+      "sha256": "7e3ebc1d8f42c56c6476e6145a91ccc277e998c4974aa2a7ba9160300d67fa4c",
       "mode": "0644"
     },
     {
@@ -313,7 +313,7 @@
     },
     {
       "path": "distribution/files/common/skills/prompt-patterns/SKILL.md",
-      "sha256": "2d88715fd06b4b9245acceb41197cfb1fabd7bab96c9ce3ef6c0cb3ccf084a5e",
+      "sha256": "38cbab5c6f0a3007fa9b2580a65883e147e48922b3488e3f8075e137ca36382e",
       "mode": "0644"
     },
     {
@@ -383,7 +383,7 @@
     },
     {
       "path": "distribution/files/common/skills/starter-kit-workflows/references/commands/plan.md",
-      "sha256": "379ad07eb9d1f18c8d3fa18853c39345a9ad04ff69dd575c1c07327c65bf3b86",
+      "sha256": "18f4fa3482771b1c3d3f1de292eef93eb0a62b366598393834f82fe6a1cf4143",
       "mode": "0644"
     },
     {
@@ -413,7 +413,7 @@
     },
     {
       "path": "distribution/files/common/skills/starter-kit-workflows/references/commands/verify.md",
-      "sha256": "6b672dab35b2214ad2c34574b67ddb433b7e8ff11b886784e3ac724651a410e9",
+      "sha256": "c5a9c5d3d00938bf51cb4875bdb4aef19425c923c6da90be1822767552ccc237",
       "mode": "0644"
     },
     {
@@ -453,7 +453,7 @@
     },
     {
       "path": "distribution/files/common/skills/verification-loop/SKILL.md",
-      "sha256": "3a5427b2c67255b265dd4947efec2c1944a5fc6f432184f67343b7b7ac4baa27",
+      "sha256": "6c5c3081beb5f92cd1c2ece946099a9fc58514b0745629c566d0dea92ce4c6f9",
       "mode": "0644"
     },
     {
@@ -558,7 +558,7 @@
     },
     {
       "path": "docs/assessments/plain-codex-comparison.md",
-      "sha256": "fe648654bae91e6f4c69663b08a07a4b6d33b30325eaf92231db52e1a9bbadfa",
+      "sha256": "8b697f9dbb0ea18fd30a48d1fbbaf7f1068d16e7f61746f704abb99fec61393a",
       "mode": "0644"
     },
     {
@@ -598,7 +598,12 @@
     },
     {
       "path": "docs/releases/0.79.2-codex.1.md",
-      "sha256": "b0728f53f793bb25196fa22da7f943f2677ba346f9dbfee627fd431cf74cb0cc",
+      "sha256": "162e22931a77b82144f66e20de6a86363fb32baf05987110f5db4a88cfb5d69a",
+      "mode": "0644"
+    },
+    {
+      "path": "docs/releases/0.81.3-codex.1.md",
+      "sha256": "e2d5d12f93c699495ac833c25ca2b9d1461926d83a48b2bd86f773632eae2607",
       "mode": "0644"
     },
     {
@@ -732,6 +737,11 @@
       "mode": "0644"
     },
     {
+      "path": "docs/testing/upstream-0792-publication-proof.json",
+      "sha256": "dca50bf61d4683791640215360cdd20394c9fdd38dadac55448c99af5f63029e",
+      "mode": "0644"
+    },
+    {
       "path": "docs/testing/upstream-0792-release-evidence.json",
       "sha256": "8626867ebfa89bbb65611439c33bef6a6f6b9c4300b4feb0853773ef25bc1441",
       "mode": "0644"
@@ -742,8 +752,13 @@
       "mode": "0644"
     },
     {
+      "path": "docs/testing/upstream-0813-release-evidence.json",
+      "sha256": "ff7ae81df1b5a75142679a7fc51a1af042381e34e291296c02e1ecf64bd01c4f",
+      "mode": "0644"
+    },
+    {
       "path": "docs/work/INDEX.md",
-      "sha256": "d21289f5f135f7793cebc51c3d25750ceff6371b615f876f463e53391aa2f057",
+      "sha256": "43ceba3708dba11cdc0931dafe576780fa111ff8789305f8e69e4ea91aa15df1",
       "mode": "0644"
     },
     {
@@ -952,6 +967,11 @@
       "mode": "0644"
     },
     {
+      "path": "docs/work/port/PORT-0014-workflows.md",
+      "sha256": "34939d6ecb2c916e10a4b0c32e71963f015137c77cf6b7693da807f061daadd7",
+      "mode": "0644"
+    },
+    {
       "path": "docs/work/release/REL-0001-v0.78.1-codex.1.md",
       "sha256": "c457cbe858c53a4a0020ce743989dba05e8bfe1222dfb49e9a1631a94ada53f9",
       "mode": "0644"
@@ -983,7 +1003,12 @@
     },
     {
       "path": "docs/work/release/REL-0007-upstream-0792.md",
-      "sha256": "a8cee15bfd0e3fe03770455253ae1945efd689740007c5df7d0bd3b71abeb545",
+      "sha256": "85cd29012f494da76870dff7afb40e1a30182d1e59406652e620aa07cf6350bc",
+      "mode": "0644"
+    },
+    {
+      "path": "docs/work/release/REL-0008-upstream-0813.md",
+      "sha256": "c303495e229f31e12f29670f667c8fd5ca0a906b39ecac3ee945afa740757641",
       "mode": "0644"
     },
     {
@@ -1012,8 +1037,13 @@
       "mode": "0644"
     },
     {
+      "path": "docs/work/sync/SYNC-0006-upstream.md",
+      "sha256": "a9aeb1dff8e5be18fda7550e28b75f2bd4dca1d93d618cfef2e2ef5a62aa1e58",
+      "mode": "0644"
+    },
+    {
       "path": "package.json",
-      "sha256": "44f90f3e686705cbb1454eea015a278e36e471999b326c49d02557af2101ff3c",
+      "sha256": "807304887155eb9de139c6dddbd64e6ab0af7e91cdf78e54622cbd075e10c415",
       "mode": "0644"
     },
     {
@@ -1092,6 +1122,61 @@
       "mode": "0644"
     },
     {
+      "path": "porting/baselines/0.79.2-codex.1/distribution/files/common/agents/planner.toml",
+      "sha256": "a972f0590601c56106ac5d8aca07ea9c88b70a5532cd228aef0e499470ff4662",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.79.2-codex.1/distribution/files/common/skills/prompt-patterns/SKILL.md",
+      "sha256": "2d88715fd06b4b9245acceb41197cfb1fabd7bab96c9ce3ef6c0cb3ccf084a5e",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.79.2-codex.1/distribution/files/common/skills/starter-kit-workflows/references/commands/plan.md",
+      "sha256": "379ad07eb9d1f18c8d3fa18853c39345a9ad04ff69dd575c1c07327c65bf3b86",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.79.2-codex.1/distribution/files/common/skills/starter-kit-workflows/references/commands/verify.md",
+      "sha256": "6b672dab35b2214ad2c34574b67ddb433b7e8ff11b886784e3ac724651a410e9",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.79.2-codex.1/distribution/files/common/skills/verification-loop/SKILL.md",
+      "sha256": "3a5427b2c67255b265dd4947efec2c1944a5fc6f432184f67343b7b7ac4baa27",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.79.2-codex.1/porting/command-map.json",
+      "sha256": "50b831099dc148fad96f99849688a1869b5bbc614bc0585ffff8126dfbc5f56e",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.79.2-codex.1/porting/config-map.json",
+      "sha256": "14dc2053171fd26583746c2f7ec71bf4145beb46fd483b2b109f279cefbbb3ba",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.79.2-codex.1/porting/feature-map.json",
+      "sha256": "e2b6fc5a4cddacc46c04d2e7f98ba9175e60f23e3e109c41db63ff6c3b3ddc58",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.79.2-codex.1/porting/fidelity-contract.json",
+      "sha256": "41ffac7792f0cd94cf6834d2166f25c0c60b284b9750620cdbb5fbe9b6c37037",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.79.2-codex.1/porting/permissions-map.json",
+      "sha256": "c15e57d0ae97d2789cfb5fc811dd7b6375a9482a3a743db42a446add0c9a7b50",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.79.2-codex.1/upstream/source.json",
+      "sha256": "5e01a2d2aa4b4204d9ba8e5b3c3028b1a84ceaf48203a50f219dfae8fd19db8e",
+      "mode": "0644"
+    },
+    {
       "path": "porting/candidates/0.79.2/README.md",
       "sha256": "65865a4b06c05511eafcac43e5d4a9443738ae08affb1e256cf8cbd597f82bed",
       "mode": "0644"
@@ -1138,27 +1223,27 @@
     },
     {
       "path": "porting/command-map.json",
-      "sha256": "50b831099dc148fad96f99849688a1869b5bbc614bc0585ffff8126dfbc5f56e",
+      "sha256": "4593245b0347836fe80190e8292ec0190d71d885f0db6f2ee7712735e59132c4",
       "mode": "0644"
     },
     {
       "path": "porting/config-map.json",
-      "sha256": "14dc2053171fd26583746c2f7ec71bf4145beb46fd483b2b109f279cefbbb3ba",
+      "sha256": "28838f551dea252f6a0540bfcb0392d3cd79519c6c2d63ebb3bfa830ea7e0ed8",
       "mode": "0644"
     },
     {
       "path": "porting/feature-map.json",
-      "sha256": "e2b6fc5a4cddacc46c04d2e7f98ba9175e60f23e3e109c41db63ff6c3b3ddc58",
+      "sha256": "98221473056b390705cafb6a06cdbe7e2bcad2fb5ab519a3f781b2d8e1c5b4a9",
       "mode": "0644"
     },
     {
       "path": "porting/fidelity-contract.json",
-      "sha256": "41ffac7792f0cd94cf6834d2166f25c0c60b284b9750620cdbb5fbe9b6c37037",
+      "sha256": "168a58586eae44c09b0b2a623cdf583fa7937c5420ab3f6dc8d15472f0b6731f",
       "mode": "0644"
     },
     {
       "path": "porting/permissions-map.json",
-      "sha256": "c15e57d0ae97d2789cfb5fc811dd7b6375a9482a3a743db42a446add0c9a7b50",
+      "sha256": "654f2816e7d7232b513f10d50b1ba33ababf94688004d900d41a57f92f4f6d1f",
       "mode": "0644"
     },
     {
@@ -1179,6 +1264,11 @@
     {
       "path": "porting/upstream-0792-delta.json",
       "sha256": "bb03ddbe209b48d2b4b943d6bd0dec0407f497f92fbbfbd7318902b827cd1723",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/upstream-0813-delta.json",
+      "sha256": "4c57826cbb792db3034662b3c3645e2df3d08c55916d843b98c62052bbd48c1d",
       "mode": "0644"
     },
     {
@@ -1213,7 +1303,12 @@
     },
     {
       "path": "release/0.79.2-codex.1.json",
-      "sha256": "19a3991e9cbeba14c793c3ba047d502f05b78886209be7ec4981e642c5f0563c",
+      "sha256": "4e242d76e9922d4e4eaa4774c689321d2614ccd47d53f978b6d1c9f0d4f776ba",
+      "mode": "0644"
+    },
+    {
+      "path": "release/0.81.3-codex.1.json",
+      "sha256": "53f9c39fbb2643c066b7d523757bd46ff513b52db50ffb301b05533295c976cb",
       "mode": "0644"
     },
     {
@@ -1358,7 +1453,7 @@
     },
     {
       "path": "scripts/lib/behavior-version.mjs",
-      "sha256": "d1da5ee42f313705763c049d04611a1e90795bc408ea28dfdbc3b17e9c090364",
+      "sha256": "c5714dd78bca6c9a1387aab200988ef209940b5569f67aa6d0f3213ac480fd27",
       "mode": "0644"
     },
     {
@@ -1394,6 +1489,11 @@
     {
       "path": "scripts/lib/upstream-release-candidate.mjs",
       "sha256": "5609c477b5739d790270e43f9d4df39189442a7f1386345ee6bbce634f75f4eb",
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/lib/workflow-release.mjs",
+      "sha256": "a13c79c8afb41f05f091c173b6a9301282559e323f15f2c46c7f26dd8ff7718c",
       "mode": "0644"
     },
     {
@@ -1448,12 +1548,12 @@
     },
     {
       "path": "scripts/verify-repository.mjs",
-      "sha256": "6bc1a93c76a79653beff9810cceb56c445d95c7886a17ff3ab7f1b77fc244022",
+      "sha256": "54d7afadb6a5161983415ffb31323b8fd7fa2238da97b0d743b23381bc059865",
       "mode": "0644"
     },
     {
       "path": "scripts/verify-upstream-candidate.mjs",
-      "sha256": "4ae8b8895c74602c3230817b0cd5eebc87fd9a573b429a9ed50d174b7b7c579e",
+      "sha256": "6d9e9d1330a62aec7e2f6fa04495cabab371bde5cc743313c0177dd608514369",
       "mode": "0644"
     },
     {
@@ -1543,7 +1643,7 @@
     },
     {
       "path": "tests/fidelity.test.mjs",
-      "sha256": "515369cfbc7617a6599d13e19e968d6632dcb0342e96846766900b6414401057",
+      "sha256": "7386fb06527d31d2695e5c3817b71e38e4cadee7d5158010ca29b1bd5525e293",
       "mode": "0644"
     },
     {
@@ -1648,7 +1748,7 @@
     },
     {
       "path": "tests/helpers/historical-05.mjs",
-      "sha256": "abe5bfa25b37481f544cd2840a25cd8deb19fd3fe64afe4326edba515d1f6193",
+      "sha256": "6474706cdfa0f6d1f1ed289afb814194e880d0943527c3741ae90a5409acb459",
       "mode": "0644"
     },
     {
@@ -1723,12 +1823,17 @@
     },
     {
       "path": "tests/upstream-release-candidate.test.mjs",
-      "sha256": "0a72bfc322d664c5d265d9eb8f1c5789e340c6eb72a68d8e299edfbcc7a903ae",
+      "sha256": "e61465adc503674171533bb848db6bd8b165de7ced970457cc779227a972fd4e",
+      "mode": "0644"
+    },
+    {
+      "path": "tests/workflows-0813.test.mjs",
+      "sha256": "e476cc4072236bc76672acbd53a0f40adcf691d8e3f8de3d37b811e2f0f77593",
       "mode": "0644"
     },
     {
       "path": "upstream/README.md",
-      "sha256": "64921a1b1aeca9f32b8171653ae52abd6e9717923d9ccded249637a10b89aea4",
+      "sha256": "1ca7bfe1c5f40d203406af113b91bc0299e4699f8322094b7d802ae29f5f5f79",
       "mode": "0644"
     },
     {
@@ -1787,13 +1892,18 @@
       "mode": "0644"
     },
     {
+      "path": "upstream/ledger/0.81.3.md",
+      "sha256": "ffc1951f44514af227137ae27ae6c0231bb5c63ee11bc1c136e94bdd6423b3b2",
+      "mode": "0644"
+    },
+    {
       "path": "upstream/ledger/INDEX.md",
-      "sha256": "b15a3c66338aae0aa392b9e1f2d39b91fcc963c217d1ba8075903fcc377cb198",
+      "sha256": "8cb1fdf0d353a15a5afb8ca6d7471a13709056b874085a1208131cc38153c991",
       "mode": "0644"
     },
     {
       "path": "upstream/source.json",
-      "sha256": "5e01a2d2aa4b4204d9ba8e5b3c3028b1a84ceaf48203a50f219dfae8fd19db8e",
+      "sha256": "ddc436963bedc4396ee85335681c5b1a601fff923795ac4fcb9a4d978b5016a0",
       "mode": "0644"
     }
   ]

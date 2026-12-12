@@ -1,7 +1,8 @@
 # 素のCodexとcodex-starter-kit適用時の比較評価
 
 - Assessed: 2026-09-21
-- Kit version: `0.79.2-codex.1`
+- Kit version: `0.81.3-codex.1`。計画・検証の指示を更新。下記の過去評価は再測定していない。
+- 前版 Kit version: `0.79.2-codex.1`
 - 更新機構を収録した改訂版: Kit version: `0.78.1-codex.5`。Private正式リリース済み。本評価を新版の新規動作試験や定量評価として読み替えず、追加機能の証拠は[検証条件と受入経過](../testing/UPDATE_CANDIDATE_EVIDENCE.md)で別に管理する。
 - 原評価の版: `0.78.1-codex.3`
 - 追記確認: 2026-10-11。今回の指示補強・検証基盤追加でもモデル自体を強化するものではない。新しい定量A/B評価を実施したという意味ではない。

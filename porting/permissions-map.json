@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "upstreamCommit": "475212e627d490c57e593693c049a98cabe76b59",
+  "upstreamCommit": "b3ac1bc1e1ec2f5c579cfe26c90681a8266b06b4",
   "sourcePath": "config/permissions.json",
   "sourceSha256": "95d3edd9a690d0a46388f01515d45f49cbdda1ec9257e093eb22de6aa5756193",
   "disableBypassPermissionsMode": {
@@ -647,6 +647,6 @@
     }
   ],
   "status": "accepted",
-  "deltaContract": "porting/upstream-0792-delta.json",
-  "acceptanceEvidence": "docs/testing/upstream-0792-release-evidence.json"
+  "deltaContract": "porting/upstream-0813-delta.json",
+  "acceptanceEvidence": "docs/testing/upstream-0813-release-evidence.json"
 }

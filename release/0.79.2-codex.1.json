@@ -24,8 +24,14 @@
     "plan": "docs/testing/upstream-0792-release-evidence.json"
   },
   "publication": {
-    "tagCreated": false,
-    "releaseCreated": false
+    "tagCreated": true,
+    "releaseCreated": true,
+    "tag": "v0.79.2-codex.1",
+    "tagObject": "9055025413d81a2cba6d020296b7cfee1cf3a579",
+    "commit": "a2299b57e2d6a40d40727eee40868b338299e96b",
+    "url": "https://github.com/yamazaki/codex-starter-kit/releases/tag/v0.79.2-codex.1",
+    "publishedAt": "2026-10-18T13:52:09Z",
+    "scope": "post-publication management record; immutable public tag retains the approved pre-creation snapshot"
   },
   "verification": {
     "localInstall": false,
@@ -35,6 +41,7 @@
     "finalAudit": {
       "scope": "exact final public export and private history/tree",
       "evidence": "separate immutable promotion review packet; not an in-tree self-attestation"
-    }
+    },
+    "publicationProof": "docs/testing/upstream-0792-publication-proof.json"
   }
 }

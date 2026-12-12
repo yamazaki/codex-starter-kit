@@ -1,6 +1,6 @@
 {
   "name": "codex-starter-kit",
-  "version": "0.79.2-codex.1",
+  "version": "0.81.3-codex.1",
   "private": true,
   "type": "module",
   "scripts": {

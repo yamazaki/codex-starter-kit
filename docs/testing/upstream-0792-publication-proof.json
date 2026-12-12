@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-10-18",
+  "status": "published-and-read-back",
+  "version": "0.79.2-codex.1",
+  "repository": "yamazaki/codex-starter-kit",
+  "publicBase": "f844d9c9fee0639f3a66cb6fa9b20bcaf9c8b032",
+  "publicCommit": "a2299b57e2d6a40d40727eee40868b338299e96b",
+  "approvedSnapshotCommit": "218436bc601770ba6f1efc0b5515818c6c584762",
+  "tree": "6202878df6e16c0cc69d0842300f9e3aa49fe775",
+  "approvedTreeIdentical": true,
+  "files": 360,
+  "diff": {
+    "ADD": 53,
+    "UPDATE": 29,
+    "REMOVE": 0
+  },
+  "tag": {
+    "name": "v0.79.2-codex.1",
+    "object": "9055025413d81a2cba6d020296b7cfee1cf3a579",
+    "commit": "a2299b57e2d6a40d40727eee40868b338299e96b"
+  },
+  "release": {
+    "name": "0.79.2-codex.1",
+    "url": "https://github.com/yamazaki/codex-starter-kit/releases/tag/v0.79.2-codex.1",
+    "publishedAt": "2026-10-18T13:52:09Z",
+    "draft": false,
+    "prerelease": false,
+    "observedLatest": true,
+    "notesSha256": "9c84be3d85ced8eee02c6b1457a4503509417c845839ab6e1a1c5dec694565ac"
+  },
+  "ci": {
+    "runId": 39133261518,
+    "url": "https://github.com/yamazaki/codex-starter-kit/actions/runs/39133261518",
+    "commit": "a2299b57e2d6a40d40727eee40868b338299e96b",
+    "node": 22,
+    "jobs": [
+      {
+        "name": "test (ubuntu-latest, 22)",
+        "url": "https://github.com/yamazaki/codex-starter-kit/actions/runs/39133261518/job/117692572297",
+        "conclusion": "success",
+        "source": {
+          "tests": 142,
+          "pass": 142,
+          "fail": 0,
+          "skipped": 0
+        },
+        "assembled": {
+          "tests": 142,
+          "pass": 142,
+          "fail": 0,
+          "skipped": 0
+        },
+        "steps": {
+          "Run npm test": "success",
+          "Run npm run verify": "success",
+          "Run npm run verify:links": "success",
+          "Run node scripts/verify-upstream-candidate.mjs": "success",
+          "Run npm run verify:public": "success"
+        }
+      },
+      {
+        "name": "test (macos-latest, 22)",
+        "url": "https://github.com/yamazaki/codex-starter-kit/actions/runs/39133261518/job/117692572430",
+        "conclusion": "success",
+        "source": {
+          "tests": 142,
+          "pass": 142,
+          "fail": 0,
+          "skipped": 0
+        },
+        "assembled": {
+          "tests": 142,
+          "pass": 142,
+          "fail": 0,
+          "skipped": 0
+        },
+        "steps": {
+          "Run npm test": "success",
+          "Run npm run verify": "success",
+          "Run npm run verify:links": "success",
+          "Run node scripts/verify-upstream-candidate.mjs": "success",
+          "Run npm run verify:public": "success"
+        }
+      },
+      {
+        "name": "test (windows-latest, 22)",
+        "url": "https://github.com/yamazaki/codex-starter-kit/actions/runs/39133261518/job/117692572432",
+        "conclusion": "success",
+        "source": {
+          "tests": 142,
+          "pass": 142,
+          "fail": 0,
+          "skipped": 0
+        },
+        "assembled": {
+          "tests": 142,
+          "pass": 142,
+          "fail": 0,
+          "skipped": 0
+        },
+        "steps": {
+          "Run npm test": "success",
+          "Run npm run verify": "success",
+          "Run npm run verify:links": "success",
+          "Run node scripts/verify-upstream-candidate.mjs": "success",
+          "Run npm run verify:public": "success"
+        }
+      }
+    ],
+    "rawLogSha256": "a8d85f6d495c0c5c398d219d42e94a096bc8a1953af9055a5a78e653bd63444b"
+  },
+  "additionalAudit": {
+    "scope": "actual public promotion tree/history and release metadata",
+    "engines": [
+      "Gitleaks 8.30.1",
+      "detect-secrets 1.5.0",
+      "TruffleHog 3.99.2"
+    ],
+    "unresolvedCredentialCandidates": 0,
+    "rawNonzeroFindingsRetained": true,
+    "networkDenied": true
+  },
+  "anonymousReadback": {
+    "releasePageHttp": 200,
+    "tagVersionHttp": 200,
+    "tagVersion": "0.79.2-codex.1"
+  },
+  "realReleaseFixture": {
+    "scope": "isolated Node updater; real official GitHub Release; not a Codex UI session",
+    "nodeVersion": "v25.8.2",
+    "acquisition": {
+      "version": "0.79.2-codex.1",
+      "commit": "a2299b57e2d6a40d40727eee40868b338299e96b",
+      "files": 360,
+      "realGitHubApi": true,
+      "realTagClone": true
+    },
+    "results": {
+      "legacyManualMigration": "PASS",
+      "updaterFilesReplaced": "PASS",
+      "preservedSelectionConfigurationAgentsSafetyNet": "PASS",
+      "hookDefinitionUnchanged": "PASS",
+      "newManualRerun": "PASS",
+      "installedAutomaticEntryCurrentRelease": "PASS",
+      "journalAndLockClean": "PASS",
+      "snapshotRollbackToExactLegacyManifest": "PASS"
+    },
+    "limits": [
+      "No primary migration",
+      "No new real Codex UI/trust session",
+      "No future-version official Release created for automatic delta test"
+    ]
+  }
+}
