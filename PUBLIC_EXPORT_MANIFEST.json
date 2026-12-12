@@ -83,7 +83,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "08da86ac44fcf0ca0c845774282e3b710f7e81ec21b4688ca16d7173be8c1094",
+      "sha256": "1d031c76ba56be666a9a186aa61d7b8a74898c6998572edf0707fe5b8ae82356",
       "mode": "0644"
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "ac6931f14bdee92f154ee72010454dbeb383dae76a816f34ae8a8c5e262c33bd",
+      "sha256": "5e814611110c84c9c2b3ab0f5b27fcb0a6a42ad151e33581dd62df2995ce3c26",
       "mode": "0644"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "path": "VERSION",
-      "sha256": "3de1b72cff089ee6d51e51cbcd28b97eed34dfb9da58ac93ae4a4f2617db10a1",
+      "sha256": "39a963e786a64ff96ff65de6d6c66fe1895b6bfee014afd8b67f09f98d90595d",
       "mode": "0644"
     },
     {
@@ -533,7 +533,7 @@
     },
     {
       "path": "docs/UPDATE_WORKFLOW.md",
-      "sha256": "d38b9b011f35a5e4852ff2fffbfb482b6a195066e2eaf2514ebbb6734090c424",
+      "sha256": "7ae52c2533da4d418c9850401c214eba68961b88d75d14c059d080f9d9967e76",
       "mode": "0644"
     },
     {
@@ -558,7 +558,7 @@
     },
     {
       "path": "docs/assessments/plain-codex-comparison.md",
-      "sha256": "8b697f9dbb0ea18fd30a48d1fbbaf7f1068d16e7f61746f704abb99fec61393a",
+      "sha256": "cef048e80c47709e76220d1ef9d7bae6cc18716d395d605a7ccace2c6571e951",
       "mode": "0644"
     },
     {
@@ -604,6 +604,11 @@
     {
       "path": "docs/releases/0.81.3-codex.1.md",
       "sha256": "e2d5d12f93c699495ac833c25ca2b9d1461926d83a48b2bd86f773632eae2607",
+      "mode": "0644"
+    },
+    {
+      "path": "docs/releases/0.81.3-codex.2.md",
+      "sha256": "b945a856a4b61747a30422e5fd90d8a6a12294cef3db30516115e50e12311aa7",
       "mode": "0644"
     },
     {
@@ -692,6 +697,11 @@
       "mode": "0644"
     },
     {
+      "path": "docs/testing/notification-release-evidence.json",
+      "sha256": "36fcaba1778d9a9f58a3fc6c144d5ca5a8718a8f6f659d14920c7db5b602951c",
+      "mode": "0644"
+    },
+    {
       "path": "docs/testing/release-evidence-map.json",
       "sha256": "4333c1e07767f0d187adb90a95981b0c3fca5c614f1279703bb2cae89d9b107b",
       "mode": "0644"
@@ -753,12 +763,12 @@
     },
     {
       "path": "docs/testing/upstream-0813-release-evidence.json",
-      "sha256": "ff7ae81df1b5a75142679a7fc51a1af042381e34e291296c02e1ecf64bd01c4f",
+      "sha256": "a80a1ceb48b1adbc62fa4b08c7316039acd4a1f6bedb0fca8001049b6da0bf90",
       "mode": "0644"
     },
     {
       "path": "docs/work/INDEX.md",
-      "sha256": "43ceba3708dba11cdc0931dafe576780fa111ff8789305f8e69e4ea91aa15df1",
+      "sha256": "da9fe4e483314440f6c775e71f7dacc486be6803b17147264b83c41860ca33a8",
       "mode": "0644"
     },
     {
@@ -902,6 +912,11 @@
       "mode": "0644"
     },
     {
+      "path": "docs/work/maintenance/MNT-0023-update-notifications.md",
+      "sha256": "33f8fc44998ee6453b36a514e4b8b6850be656bd953d74943bcf6186d768b583",
+      "mode": "0644"
+    },
+    {
       "path": "docs/work/port/PORT-0001-distribution-safety-foundation.md",
       "sha256": "00f9ec36db2b1f3b30683529adad005a6caf894bfd68cddbbe2d43876576f2aa",
       "mode": "0644"
@@ -1003,12 +1018,17 @@
     },
     {
       "path": "docs/work/release/REL-0007-upstream-0792.md",
-      "sha256": "85cd29012f494da76870dff7afb40e1a30182d1e59406652e620aa07cf6350bc",
+      "sha256": "4d665c690602bf8d305056665da3ddd60fb57f3a218fd0732154d0d5fc5b1937",
       "mode": "0644"
     },
     {
       "path": "docs/work/release/REL-0008-upstream-0813.md",
-      "sha256": "c303495e229f31e12f29670f667c8fd5ca0a906b39ecac3ee945afa740757641",
+      "sha256": "b42442a0e4611e064a1f58ea3a1769041e35e32aeed5d32a6d3fadbe0586c96a",
+      "mode": "0644"
+    },
+    {
+      "path": "docs/work/release/REL-0009-notifications.md",
+      "sha256": "3ed19f5453ddb20b8ce70d8e6f59a7c2c9dc97daaae5fcee3f95c596f7585b8a",
       "mode": "0644"
     },
     {
@@ -1043,7 +1063,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "807304887155eb9de139c6dddbd64e6ab0af7e91cdf78e54622cbd075e10c415",
+      "sha256": "e3239489b869dd34c78bd2babac72c2fedca0ce5b856ffb353fa3059baa79310",
       "mode": "0644"
     },
     {
@@ -1174,6 +1194,16 @@
     {
       "path": "porting/baselines/0.79.2-codex.1/upstream/source.json",
       "sha256": "5e01a2d2aa4b4204d9ba8e5b3c3028b1a84ceaf48203a50f219dfae8fd19db8e",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.81.3-codex.1/scripts/auto-update.mjs",
+      "sha256": "0a4849aaa486a2ea649e15d8d652a65e620234f346814d776b7d6c4506e31c10",
+      "mode": "0644"
+    },
+    {
+      "path": "porting/baselines/0.81.3-codex.1/tests/update-windows-command.test.mjs",
+      "sha256": "f6a4132a5ae0678c3b21ccd2c23f9c9fd92f93fee40c6b9235123e7e2e9f203c",
       "mode": "0644"
     },
     {
@@ -1308,7 +1338,12 @@
     },
     {
       "path": "release/0.81.3-codex.1.json",
-      "sha256": "53f9c39fbb2643c066b7d523757bd46ff513b52db50ffb301b05533295c976cb",
+      "sha256": "abf0855e0742bf119daab1fd17731f94005acfd947d57904b5d6418d51e5a6fd",
+      "mode": "0644"
+    },
+    {
+      "path": "release/0.81.3-codex.2.json",
+      "sha256": "29a55cccf830ff446d9fce062f7c63c57327eb1e92e28d0edc3cedba1c1b5834",
       "mode": "0644"
     },
     {
@@ -1318,7 +1353,7 @@
     },
     {
       "path": "scripts/auto-update.mjs",
-      "sha256": "0a4849aaa486a2ea649e15d8d652a65e620234f346814d776b7d6c4506e31c10",
+      "sha256": "df8aaafe0ccce47a9e006fac89e6698d854d6d761b0aa62308fce424911bbc15",
       "mode": "0644"
     },
     {
@@ -1453,7 +1488,7 @@
     },
     {
       "path": "scripts/lib/behavior-version.mjs",
-      "sha256": "c5714dd78bca6c9a1387aab200988ef209940b5569f67aa6d0f3213ac480fd27",
+      "sha256": "59672dcf4213dc81979f015104d66727709eb9f4d4a2cdb6b9ac3621fa65c9fe",
       "mode": "0644"
     },
     {
@@ -1493,7 +1528,7 @@
     },
     {
       "path": "scripts/lib/workflow-release.mjs",
-      "sha256": "a13c79c8afb41f05f091c173b6a9301282559e323f15f2c46c7f26dd8ff7718c",
+      "sha256": "92cdf506561a3e6e61640a0db7e3cb690fbb07165113851d7b89024060787931",
       "mode": "0644"
     },
     {
@@ -1553,7 +1588,7 @@
     },
     {
       "path": "scripts/verify-upstream-candidate.mjs",
-      "sha256": "6d9e9d1330a62aec7e2f6fa04495cabab371bde5cc743313c0177dd608514369",
+      "sha256": "e7ac829ae0ad721eb8fa482e1d585fb6c9883cc867c5e367288f9e67343f083f",
       "mode": "0644"
     },
     {
@@ -1807,13 +1842,18 @@
       "mode": "0644"
     },
     {
+      "path": "tests/update-notification.test.mjs",
+      "sha256": "388ad4f3809eb8d42b27425fd9ea789994daadefe8731bb09e4176d2e214ff6f",
+      "mode": "0644"
+    },
+    {
       "path": "tests/update-release-evidence.test.mjs",
       "sha256": "bee63bdde198ea4230495eb4a551a300e10b606279ad1b34a0fd6adf202a4949",
       "mode": "0644"
     },
     {
       "path": "tests/update-windows-command.test.mjs",
-      "sha256": "f6a4132a5ae0678c3b21ccd2c23f9c9fd92f93fee40c6b9235123e7e2e9f203c",
+      "sha256": "1ddf60442ccdc1a22a4ccb1c48b5d114289a6c691c1069f2ccb76dececfb0cb0",
       "mode": "0644"
     },
     {
@@ -1823,7 +1863,7 @@
     },
     {
       "path": "tests/upstream-release-candidate.test.mjs",
-      "sha256": "e61465adc503674171533bb848db6bd8b165de7ced970457cc779227a972fd4e",
+      "sha256": "8f78fd093ac8a59cacce70222c1bd2e24e9891bdfbcf2c5410b51402fd5450b6",
       "mode": "0644"
     },
     {

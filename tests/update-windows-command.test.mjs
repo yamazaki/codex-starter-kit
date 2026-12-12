@@ -40,10 +40,15 @@ test('generated native startup command checks, applies and refuses incomplete st
  const event=JSON.stringify({hook_event_name:'SessionStart',source:'startup'});
  for(const mode of ['check','apply']){
   saveUpdateConfig(roots,{source:{kind:'release',repository:RELEASE_REPOSITORY},autoMode:mode});runKitUpdate(roots,{localRoot:source,registration:'enable'});
-  fs.appendFileSync(path.join(source,'distribution/files/common/skills/codex-starter-kit-feedback/SKILL.md'),'\nNative '+mode+' fixture.\n');fs.writeFileSync(path.join(source,'VERSION'),'0.78.1-codex.5\n');
+  fs.appendFileSync(path.join(source,'distribution/files/common/skills/codex-starter-kit-feedback/SKILL.md'),'\nNative '+mode+' fixture.\n');const next=mode==='check'?'0.78.1-codex.5':'0.78.1-codex.6';
+  fs.writeFileSync(path.join(source,'VERSION'),next+'\n');
   const stamp=path.join(meta,'update-check.json');if(fs.existsSync(stamp))fs.unlinkSync(stamp);
   const hook=JSON.parse(fs.readFileSync(path.join(roots.codexHome,'hooks.json'))).hooks.SessionStart[0].hooks[0],command=process.platform==='win32'?hook.commandWindows:hook.command;
-  const result=invoke(command,event);assert.equal(result.status,0,result.stderr);assert.equal(result.stderr,'');const output=JSON.parse(result.stdout);assert.ok(output.systemMessage.includes(mode==='check'?'preview':'updated'));
+  const result=invoke(command,event);assert.equal(result.status,0,result.stderr);assert.equal(result.stderr,'');const output=JSON.parse(result.stdout);assert.ok(output.systemMessage.includes(mode==='check'?'更新があります':'自動更新しました'));
+  assert.ok(output.systemMessage.includes((mode==='check'?'0.78.1-codex.4':'0.78.1-codex.5')+' → '+next));
+  assert.ok(output.systemMessage.includes('1ファイル'));
+  assert.ok(output.systemMessage.endsWith('https://github.com/yamazaki/codex-starter-kit/releases/tag/v'+next));
+  assert.doesNotMatch(output.systemMessage, /[{}]|snapshotId|changes|hooks.json/);
   if(mode==='check')assert.equal(fs.readFileSync(target,'utf8'),before);
   else{const manifest=JSON.parse(fs.readFileSync(path.join(meta,'manifest.json')));assert.deepEqual(manifest.selection,selection);assert.ok(manifest.lastSnapshotId);assert.ok(fs.existsSync(path.join(meta,'snapshots',manifest.lastSnapshotId,'snapshot.json')));}
  }

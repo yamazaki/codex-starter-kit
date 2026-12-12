@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "sourceVersion": "0.81.3-codex.1",
+  "targetVersion": "0.81.3-codex.2",
+  "upstreamCommit": "b3ac1bc1e1ec2f5c579cfe26c90681a8266b06b4",
+  "newModelRuns": 0,
+  "artifacts": {
+    "scripts/auto-update.mjs": "df8aaafe0ccce47a9e006fac89e6698d854d6d761b0aa62308fce424911bbc15",
+    "tests/update-windows-command.test.mjs": "1ddf60442ccdc1a22a4ccb1c48b5d114289a6c691c1069f2ccb76dececfb0cb0",
+    "tests/update-notification.test.mjs": "388ad4f3809eb8d42b27425fd9ea789994daadefe8731bb09e4176d2e214ff6f",
+    "docs/testing/upstream-0813-release-evidence.json": "a80a1ceb48b1adbc62fa4b08c7316039acd4a1f6bedb0fca8001049b6da0bf90",
+    "docs/work/release/REL-0009-notifications.md": "3ed19f5453ddb20b8ce70d8e6f59a7c2c9dc97daaae5fcee3f95c596f7585b8a"
+  }
+}

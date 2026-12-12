@@ -4,7 +4,7 @@
 
 | ID | 分類 | 件名 | status |
 | --- | --- | --- | --- |
-| REL-0008 | RELEASE | [0.81.3-codex.1公開](release/REL-0008-upstream-0813.md) | in_progress |
+| REL-0009 | RELEASE | [0.81.3-codex.2 通知改善](release/REL-0009-notifications.md) | in_progress |
 | GOV-0005 | GOVERNANCE | [一コマンド更新と自動更新の事前承認](governance/GOV-0005-update-authorization.md) | in_progress |
 | MNT-0020 | MAINTENANCE | [手動・セッション開始時更新の共通化](maintenance/MNT-0020-update-entrypoints.md) | in_progress |
 
@@ -18,7 +18,9 @@
 
 | ID | 分類 | 件名 | status |
 | --- | --- | --- | --- |
-| REL-0007 | RELEASE | [upstream 0.79.2対応版の公開準備](release/REL-0007-upstream-0792.md) | complete |
+| MNT-0023 | MAINTENANCE | [自動更新の通知を読みやすくする](maintenance/MNT-0023-update-notifications.md) | complete |
+| REL-0007 | RELEASE | [upstream 0.79.2対応版の公開・本番初回移行](release/REL-0007-upstream-0792.md) | complete |
+| REL-0008 | RELEASE | [0.81.3-codex.1公開](release/REL-0008-upstream-0813.md) | complete |
 | PORT-0014 | PORT | [計画と検証の整合](port/PORT-0014-workflows.md) | complete |
 | SYNC-0006 | SYNC | [0.79.3〜0.81.3の取り込み計画](sync/SYNC-0006-upstream.md) | complete |
 | MNT-0022 | MAINTENANCE | [自動適用の実装契約修正](maintenance/MNT-0022-auto-apply-contract.md) | complete |

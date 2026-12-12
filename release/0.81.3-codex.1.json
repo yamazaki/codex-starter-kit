@@ -23,8 +23,14 @@
     "plan": "docs/testing/upstream-0813-release-evidence.json"
   },
   "publication": {
-    "tagCreated": false,
-    "releaseCreated": false
+    "tagCreated": true,
+    "releaseCreated": true,
+    "tag": "v0.81.3-codex.1",
+    "tagObject": "5a71fceed0ba0dbc788482d9bd68453f485659d7",
+    "commit": "bb94796ccc975aa0c93dd5159ca445f6b4e6dd39",
+    "url": "https://github.com/yamazaki/codex-starter-kit/releases/tag/v0.81.3-codex.1",
+    "publishedAt": "2026-12-12T05:50:18Z",
+    "scope": "Post-publication record. The published tag retains the reviewed pre-publication snapshot."
   },
   "verification": {
     "localInstall": false,

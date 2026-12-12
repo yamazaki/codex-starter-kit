@@ -9,6 +9,7 @@ const parentRoot=fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(),'csk-histo
 const repo=path.join(parentRoot,'source');
 test.after(()=>fs.rmSync(parentRoot,{recursive:true,force:true}));
 exportPublicRepository({sourceRoot:current,targetRoot:repo,config:JSON.parse(fs.readFileSync(path.join(current,'publication/public-export.json')))});
+fs.cpSync(path.join(current,'porting/baselines/0.81.3-codex.1'),repo,{recursive:true});
 fs.cpSync(path.join(current,'porting/baselines/0.79.2-codex.1'),repo,{recursive:true});
 fs.writeFileSync(path.join(repo,'VERSION'),upstreamCandidateVersion+'\n');
 function fixture(t){const parent=fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(),'csk-rc-contract-')));t.after(()=>fs.rmSync(parent,{recursive:true,force:true}));const dest=path.join(parent,'candidate');prepareUpstreamCandidate(repo,dest);return dest;}

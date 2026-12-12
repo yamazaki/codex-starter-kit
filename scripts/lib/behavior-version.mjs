@@ -1,4 +1,4 @@
-import {workflowVersion,validWorkflowRelease} from './workflow-release.mjs';
+import {workflowVersion,notificationVersion,validWorkflowRelease} from './workflow-release.mjs';
 import {upstreamAcceptedErrors,upstreamAcceptedPlan} from './upstream-release-candidate.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -79,7 +79,10 @@ export function supportedBehaviorVersion(version,base=root) {
   try {
     const file=path.join(base,'docs/testing/release-evidence-map.json');
     if(!fs.lstatSync(file).isFile()||fs.lstatSync(file).isSymbolicLink()||fs.realpathSync(file)!==file)return false;
-    if(version===workflowVersion)return validWorkflowRelease(base,JSON.parse(fs.readFileSync(path.join(base,'release',version+'.json'))));
+    if(version===workflowVersion || version===notificationVersion) {
+      const release=JSON.parse(fs.readFileSync(path.join(base,'release',version+'.json')));
+      return validWorkflowRelease(base,release,version);
+    }
     if(validBehaviorBridge(JSON.parse(fs.readFileSync(file)),{sourceVersion:suite.kitVersion,targetVersion:current,upstreamCommit:suite.upstreamCommit,hashes:behaviorArtifactHashes(base)}))return true;
     const manifest=JSON.parse(fs.readFileSync(path.join(base,'release',version+'.json')));
     if(manifest.behaviorEvidence?.plan===upstreamAcceptedPlan)return upstreamAcceptedErrors(base,version,manifest).length===0;

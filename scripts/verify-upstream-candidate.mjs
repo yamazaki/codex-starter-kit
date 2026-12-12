@@ -1,13 +1,13 @@
 import fs from 'node:fs';import path from 'node:path';import os from 'node:os';import {spawnSync} from 'node:child_process';
 import {exportPublicRepository,verifyPublicCandidate} from './export-public-lib.mjs';
 import {supportedBehaviorVersion} from './lib/behavior-version.mjs';
-import {workflowVersion} from './lib/workflow-release.mjs';
+import {workflowVersion,notificationVersion} from './lib/workflow-release.mjs';
 import {prepareUpstreamCandidate} from './prepare-upstream-candidate.mjs';
 const repo=path.resolve(import.meta.dirname,'..'),parent=fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(),'csk-assembled-ci-'))),target=path.join(parent,'candidate');
 try{
  const version=fs.readFileSync(path.join(repo,'VERSION'),'utf8').trim();
  let assembled;
- if(version===workflowVersion){
+ if(version===workflowVersion || version===notificationVersion){
   if(!supportedBehaviorVersion(version,repo))throw Error('unverified release source');
   exportPublicRepository({sourceRoot:repo,targetRoot:target,config:JSON.parse(fs.readFileSync(path.join(repo,'publication/public-export.json')))});
   verifyPublicCandidate(repo,target);
